@@ -1,0 +1,6 @@
+{
+  "406e73b4df4463ccf849a8bc1e1a4a32a6a5beec170ea73f0846ec8e8ceafa4f": "Konfiguracja i obsługa 1Password CLI (op). Przydatny podczas instalacji CLI, włączania integracji z aplikacją desktopową, logowania oraz odczytywania i przekazywania sekretów do poleceń.",
+  "bcf160fb1b593bca309d7884455c973c44a85faa4ff419e979114a084474c0e3": "Obsługuj pulpit w tle: klikaj, wpisuj tekst, przewijaj i przeciągaj bez przejmowania kursora i fokusu klawiatury ani przełączania pulpitów lub Spaces. Działa na macOS, Windows i Linuksie z modelami obsługującymi narzędzia. Wczytaj skill, gdy dostępne jest narzędzie `computer_use`.",
+  "d589f4a1470622185e75cbbfd10bdf12f2421f56c8bd1d7cc4b2ba6c8f326e4c": "Wyszukuj i instaluj komponenty React/shadcn, motywy i szablony z katalogu 21st.dev za pomocą `21st` CLI (`@21st-dev/cli`). Wyświetlaj kod komponentu lub CSS motywu, pobieraj elementy do projektu i generuj komponenty z 21st AI. Dotyczy także skryptów powłoki i CI. Jeśli projekt zawiera `components.json`, przeszukaj katalog przed ręcznym napisaniem interfejsu.",
+  "88dff88f9f4f6584aee4694e24a2f0d5288a5578fb16a2fd98349909d703f9f7": "Wyszukuj i proponuj wtyczki, sprawdzaj uprawnienia i zależności aplikacji oraz zarządzaj połączeniami lub usuwaniem wtyczek. Użyj, gdy użytkownik pyta o wtyczki albo zadanie wymaga dostępu do zewnętrznej aplikacji, konta, usługi lub źródła danych."
+}
