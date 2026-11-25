@@ -66,3 +66,11 @@ See [AI Model Collaboration & credits](docs/CREDITS.md). This is a description o
 Uruchom środowisko i zależności zgodnie z poleceniami powyżej, a następnie wybierz `--lang pl`. W aplikacji możesz zmieniać język bez ponownego uruchamiania. Polskie *omówienia opisów* to niewielki pilotaż; pełna instrukcja pozostaje w języku oryginału. Przy identycznych manifestach nadal mogą występować różnice w skryptach, konfiguracji i zasobach.
 
 **© 2026 Dariusz Cedro — projekt DCI Veridictum Lab, AI Model Collaboration.** Dziękujemy wszystkim uczestnikom i organizatorom za wspólną zabawę i inspirację.
+
+## ☕ Support the Lab / Wesprzyj laboratorium
+
+This tool is a free community gift. If you find it useful and would like to support further research, development and improvements to our technical workstation, you can voluntarily support DCI Veridictum Lab on [Patreon](https://www.patreon.com/DCI_Veridictum_Lab).
+
+To narzędzie jest bezpłatnym prezentem dla społeczności. Jeśli uważasz je za przydatne i chcesz wesprzeć dalsze badania, rozwój oraz modernizację naszego stanowiska pracy, możesz dobrowolnie wesprzeć DCI Veridictum Lab na [Patreon](https://www.patreon.com/DCI_Veridictum_Lab).
+
+Support is entirely optional and is not a condition of access or use. / Wsparcie jest całkowicie dobrowolne i nie stanowi warunku dostępu ani korzystania z narzędzia.
